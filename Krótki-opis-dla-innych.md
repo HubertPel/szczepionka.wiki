@@ -1,3 +1,3 @@
 
-Style macie w public/css
-Skrypty macie w public/js
+- Style macie w public/css
+- Skrypty macie w public/js
