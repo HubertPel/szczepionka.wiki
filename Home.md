@@ -3,4 +3,4 @@
 - Skrypty macie w public/js
 - HTML są w resources/views
 - Komendy uzupełniające poszczególne tabele w bazie:
-- php artisan db:seed --class=FaqSeeder
+- php artisan db:seed --class=FaqSeeder -> FAQ
