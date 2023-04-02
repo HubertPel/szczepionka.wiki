@@ -2,3 +2,5 @@
 - Style macie w public/css
 - Skrypty macie w public/js
 - HTML są w resources/views
+- Komendy uzupełniające poszczególne tabele w bazie:
+- php artisan db:seed --class=FaqSeeder
