@@ -4,3 +4,5 @@
 - HTML są w resources/views
 - Komendy uzupełniające poszczególne tabele w bazie:
 - php artisan db:seed --class=FaqSeeder -> FAQ
+- php artisan db:seed --class=CitiesSeeder -> Miasta
+- php artisan db:seed --class=HospitalsSeed -> Placówki
