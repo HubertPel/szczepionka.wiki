@@ -5,4 +5,5 @@
 - Komendy uzupełniające poszczególne tabele w bazie:
 - php artisan db:seed --class=FaqSeeder -> FAQ
 - php artisan db:seed --class=CitiesSeeder -> Miasta
-- php artisan db:seed --class=HospitalsSeed -> Placówki
+- php artisan db:seed --class=HospitalsSeed -> Placówki tu wywali bład bo nie jest uzupełnione nie przejmujcie sie
+- php artisan db:seed --class=AdminSeeder -> Admini
